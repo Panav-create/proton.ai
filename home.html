@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        
+        :root {
+            --bg-pure: #fcfaf7; /* Paper style */
+            --primary-proton: #6d4aff; /* Proton Violet */
+            --text-dark: #1a1a1c;
+            --text-muted: #636366;
+            --card-bg: #ffffff;
+            --border: #e5e2da;
+        }
+
+        body {
+            margin: 0;
+            background-color: var(--bg-pure);
+            color: var(--text-dark);
+            font-family: 'Inter', -apple-system, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .proton-intro {
+            padding: 100px 8%;
+            max-width: 1100px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        /* Branding Badge */
+        .brand-badge {
+            display: inline-block;
+            padding: 6px 14px;
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            color: var(--primary-proton);
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 5vw, 3.8rem);
+            font-weight: 800;
+            line-height: 1.15;
+            margin: 0 0 25px 0;
+            letter-spacing: -0.03em;
+        }
+
+        .accent {
+            color: var(--primary-proton);
+        }
+
+        .hero-desc {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            max-width: 700px;
+            margin: 0 auto 60px auto;
+            line-height: 1.6;
+        }
+
+        /* Pure Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: left;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+        }
+
+        .card h3 {
+            font-size: 1.3rem;
+            margin: 0 0 12px 0;
+            font-weight: 600;
+        }
+
+        .card p {
+            font-size: 1rem;
+            color: var(--text-muted);
+            margin: 0;
+            line-height: 1.5;
+        }
+
+        /* Comparison Specs */
+        .specs-container {
+            margin-top: 80px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 20px;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 600px;
+        }
+
+        th {
+            text-align: left;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 20px;
+            color: var(--text-muted);
+            border-bottom: 1px solid var(--border);
+        }
+
+        td {
+            padding: 20px;
+            border-bottom: 1px solid var(--border);
+            font-size: 0.95rem;
+        }
+
+        .row-label {
+            font-weight: 600;
+            color: var(--text-dark);
+            background: #fafafa;
+            width: 30%;
+        }
+
+        .footer {
+            margin-top: 60px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="proton-intro">
+        <div class="brand-badge">Intelligent Synthesis</div>
+        <h1>Triple Model Consensus. <br><span class="accent">One Perfect Answer.</span></h1>
+        
+        <p class="hero-desc">
+            Proton synchronizes the world's most capable AI engines into a singular, refined workspace. 
+            Cross-verify facts, code, and logic across the entire frontier in real-time.
+        </p>
+
+        <div class="grid">
+            <div class="card">
+                <h3>The Synthesis Engine</h3>
+                <p>Proton runs your query through GPT, Claude, and Gemini simultaneously, then distills their collective knowledge into one definitive response.</p>
+            </div>
+            <div class="card">
+                <h3>Mathematical Truth</h3>
+                <p>By comparing logic chains across different model architectures, Proton eliminates calculation errors and provides high-accuracy math verification.</p>
+            </div>
+            <div class="card">
+                <h3>Pure Efficiency</h3>
+                <p>Built on the Puter.js v2 framework for ultra-low latency. High-end intelligence delivered through a minimalist, distraction-free interface.</p>
+            </div>
+        </div>
+
+        <div class="specs-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Metric</th>
+                        <th>GPT-5.4</th>
+                        <th>Claude 3.5</th>
+                        <th>Gemini 3.1 Pro</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="row-label">Core Strength</td>
+                        <td>Logic & Coding</td>
+                        <td>Nuance & Writing</td>
+                        <td>Scale & Analysis</td>
+                    </tr>
+                    <tr>
+                        <td class="row-label">Context Limit</td>
+                        <td>Standard</td>
+                        <td>Enhanced</td>
+                        <td>2M+ Tokens</td>
+                    </tr>
+                    <tr>
+                        <td class="row-label">Role in Proton</td>
+                        <td>The Architect</td>
+                        <td>The Stylist</td>
+                        <td>The Researcher</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="footer">
+            Proton AI // Minimalist Intelligence Node.
+        </div>
+    </section>
+
+</body>
+</html>
